@@ -23,6 +23,8 @@
 - Bedrock locale to PocketMine language-code mapping.
 - Server-wide and per-player translation helpers.
 - `LanguageCreationEvent` for selecting a custom `Language` subclass.
+- `LocaleBridge::extend()` merges extra `.ini` folders (another plugin or addon) into the loaded languages.
+- `LocaleBridge::useVariants()` renders translation markers per player (themes, per-condition looks); `LocaleBridge::forPlayer()` returns the player's variant.
 - A CLI generator for typed translation keys, parameter metadata, and factories.
 
 ## Requirements
